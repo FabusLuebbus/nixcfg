@@ -79,6 +79,13 @@ _: {
         IdentityFile = "~/.ssh/id_ed25519";
       };
 
+      "hostinger" = {
+        User = "fabian";
+        IdentityFile = "~/.ssh/id_ed25519";
+        HostName = "92.113.21.107";
+        Port = "2345";
+      };
+
       "horeka" = {
         HostName = "horeka.scc.kit.edu";
         User = "co7453";

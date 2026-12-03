@@ -102,6 +102,7 @@
     xournalpp # pdf editing
     pdfarranger
     anki
+    zotero
 
     # communication
     slack
