@@ -96,6 +96,9 @@
   # ------------------------------------------------------------------- misc QoL
   services.fwupd.enable = true; # firmware updates
   hardware.enableRedistributableFirmware = true;
+  # Makes /bin and /usr/bin resolve common tools, so scripts with
+  # #!/bin/bash or #!/usr/bin/env shebangs run unmodified.
+  services.envfs.enable = true;
 
   # Uncomment if you want to SSH *into* this machine.
   # services.openssh = {
